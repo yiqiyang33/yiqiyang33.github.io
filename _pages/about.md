@@ -51,6 +51,7 @@ Prior to my PhD, I received my bachelor’s degree from Shanghai Jiao Tong Unive
 
 
 # 🎖 Honors and Awards
+- *2026.9* John and Serena Liew Doctoral Fellowship, Chicago Booth.
 - *2025.10* Finalist, [INFORMS Undergraduate Operations Research Prize](https://www.informs.org/Recognizing-Excellence/INFORMS-Prizes/Undergraduate-Operations-Research-Prize) (Top 8 worldwide).
 - *2024.12* China National Scholarship (0.2% domestically). 
 - *2024.10* Academic Excellence Scholarship (Top 2% SJTU). 
